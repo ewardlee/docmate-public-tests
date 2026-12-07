@@ -23,6 +23,15 @@ Historical [external TestFlight test notes](BETA.md) are retained only as archiv
 
 **[Download the fictional field-service work order and try the 5-minute demo](FIELD_SERVICE_DEMO.md).** Includes two PDF versions, a customer-signature box, an offline handover test, and a Compare mission. All personal information is invented.
 
+
+## 工地文件轉寄前｜用虛構 PDF 練習遮蔽
+
+1. 在 iPhone 或 iPad 下載[虛構合約](https://docmate.me/real-app/try/samples/compare-original.pdf)，先用 PDF 閱讀器搜尋 `30 October 2026`，確認能找到第 02 節的交期。
+2. 匯入 DocMate，用 **Redaction（需要 Pro）** 選取完整日期，再另存一份套用遮蔽的 PDF。保留原檔。
+3. 用另一個 PDF 閱讀器重開匯出的副本。放大查看該區，搜尋原日期，並嘗試選取或複製該處文字。再重開原檔，確認交期仍在。這是這個範例的驗收步驟。正式文件請依自己的分享與審核流程處理。
+
+[台灣 App Store](https://apps.apple.com/tw/app/id6786910043) · [用虛構內容回報哪一步卡住](https://github.com/ewardlee/docmate-public-tests/issues/1)
+
 ---
 
 ## Official links
@@ -42,7 +51,6 @@ Read METHOD.md and LIMITATIONS.md. Reproduction instructions are in REPRODUCE.md
 
 **Historical evidence note:** The original files and recorded results in this repository were captured with DocMate 1.1.0 (Build 60), not re-generated in V2.
 
-**Current public App Store release: DocMate 2.0.0 (Build 147).**
-App Store: https://apps.apple.com/app/id6786910043
+**Current public release:** [Check the current version on the App Store](https://apps.apple.com/app/id6786910043).
 Website: https://docmate.me
 Contact: support@docmate.me
