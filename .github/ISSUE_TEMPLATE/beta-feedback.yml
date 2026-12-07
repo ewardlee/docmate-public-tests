@@ -1,12 +1,12 @@
-name: DocMate 2.0 beta feedback
-description: Report a bug, confusing workflow, performance problem, or useful product observation from TestFlight.
-title: "[Beta 120] "
+name: DocMate App Store feedback
+description: Report a bug, confusing workflow, performance problem, or useful observation from the public App Store version.
+title: "[App Store] "
 labels: []
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for testing DocMate 2.0. Please do not upload private documents, signatures, IDs, financial statements, or confidential business files.
+        Thanks for trying the public App Store version of DocMate. Please do not upload private documents, signatures, IDs, financial statements, or confidential business files.
   - type: dropdown
     id: role
     attributes:
@@ -44,15 +44,15 @@ body:
   - type: input
     id: build
     attributes:
-      label: DocMate build
-      value: "2.0.0 (120)"
+      label: DocMate version and build
+      placeholder: "Example: 2.0.2 (build number, if known)"
     validations:
       required: true
   - type: input
     id: device
     attributes:
       label: Device and OS
-      placeholder: "Example: iPhone 18 Pro Max, iOS 27.2"
+      placeholder: "Example: iPhone and its iOS version, or iPad and its iPadOS version"
     validations:
       required: true
   - type: textarea

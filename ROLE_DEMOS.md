@@ -8,7 +8,7 @@ These are **fictional, privacy-safe PDF samples** that you can use with **DocMat
 
 You do not need to create your own document before testing. Pick the role closest to your real work, download V1 and V2, then run the short mission.
 
-**After the test:** share privacy-safe feedback using the **[2-minute DocMate workflow feedback form](https://forms.gle/5Zo7hoFX7rJVKH5x7)**. Do not submit private documents or customer information.
+**After the test:** share privacy-safe feedback using the **[public App Store sample feedback page](https://github.com/ewardlee/docmate-public-tests/issues/1)**. Do not submit private documents or customer information.
 
 ## Legal / contracts
 

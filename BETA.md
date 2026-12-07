@@ -76,19 +76,9 @@ If you have two devices using the same Apple Account, create or import a documen
 ### 5. Stress it
 Try a long or image-heavy PDF, Search, Workspace or Activity. Report slow loading, repeated refreshing, missing thumbnails, heat, memory pressure, crashes, or anything that makes the app feel unreliable.
 
-## Send feedback
+## Feedback on the current App Store release
 
-To share an actionable report, take a privacy-safe screenshot, describe the exact step and send it using the GitHub issue template or short feedback form below. Do not share confidential content.
-
-For a structured bug report, use the GitHub template:
-
-**[Submit DocMate beta feedback](https://github.com/ewardlee/docmate-public-tests/issues/new?template=beta-feedback.yml)**
-
-If you do not use GitHub — or if you want to opt in to future beta follow-up — use the short DocMate feedback form:
-
-**[Share real-world beta feedback / join the Founding Tester Circle](https://forms.gle/5Zo7hoFX7rJVKH5x7)**
-
-The form does not require a Google sign-in and does not ask you to upload documents. Contact details are optional.
+Share a [short sample workflow note](https://github.com/ewardlee/docmate-public-tests/issues/1) or [report an issue with the App Store version](https://github.com/ewardlee/docmate-public-tests/issues/new?template=beta-feedback.yml). Use the examples in this repository. The former beta survey has been retired from this page.
 
 Useful reports include:
 - build number, device and OS version;
@@ -102,9 +92,9 @@ Useful reports include:
 
 ## Founding Beta Circle
 
-People who complete several missions or submit especially actionable reports may be invited to future betas and, with permission, acknowledged as early contributors.
+During the original beta, people who completed several missions or submitted especially actionable reports could be invited to later betas and, with permission, acknowledged as early contributors.
 
-This is recognition for honest testing. It is **not payment or a request for a positive App Store review or rating**.
+This recognized honest testing. It is **not payment or a request for a positive App Store review or rating**.
 
 ## More about DocMate 2.0
 

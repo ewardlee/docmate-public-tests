@@ -44,13 +44,13 @@ This is a **test**, not a claim that every step has been confirmed to work in al
 
 **One question still helps:** What do you actually do today to get a work order or handover PDF signed before leaving a job — paper, WhatsApp, email, another signing app, or something else? Where does it waste time?
 
-Reply on the recruitment thread if you prefer. We are asking for honest feedback, including reasons **not** to use DocMate.
+[Share your workflow on the sample feedback page](https://github.com/ewardlee/docmate-public-tests/issues/1) if you prefer. We are asking for honest feedback, including reasons **not** to use DocMate.
 
 ## Feedback
 
 - Take a privacy-safe screenshot and note the exact step, device and app version.
-- [Quick feedback form (no Google sign-in needed)](https://forms.gle/5Zo7hoFX7rJVKH5x7)
-- [Structured GitHub issue](https://github.com/ewardlee/docmate-public-tests/issues/new?template=beta-feedback.yml)
+- [Share a brief App Store workflow note](https://github.com/ewardlee/docmate-public-tests/issues/1)
+- [Report an App Store version issue](https://github.com/ewardlee/docmate-public-tests/issues/new?template=beta-feedback.yml)
 - [DocMate 2.0 App Store download](https://apps.apple.com/app/id6786910043)
 
 Please report your device, app build, exact steps, what you expected, what happened, and whether Airplane Mode was on. **Never submit real contracts, addresses, IDs or signatures.**
