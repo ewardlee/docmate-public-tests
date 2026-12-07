@@ -6,6 +6,8 @@
 
 **[Try it yourself: six fictional PDF test packs](https://docmate.me/real-app/try/)** · **[Watch seven actual app demonstrations](https://docmate.me/real-app/)**.
 
+**[Tell us what happened when you tried a sample](https://github.com/ewardlee/docmate-public-tests/issues/1).** One sentence about what worked or where you got stuck is enough. Use the fictional samples and keep personal or client documents out of public comments.
+
 **DocMate 2.0 is publicly available for iPhone and iPad.** When someone sends a revised PDF right before signing, check what actually changed. Scan, OCR, Compare, Review, add a visible signature, save and reopen in one mobile workflow. PDF Compare requires DocMate Pro; verify important changes against the original document.
 
 **[Download DocMate 2.0 on the App Store](https://apps.apple.com/app/id6786910043)**
