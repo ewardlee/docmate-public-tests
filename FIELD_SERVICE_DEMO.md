@@ -10,6 +10,17 @@
 
 No real customer document needed. This fictional PDF has the full work order on page 1 and a blank customer-signature area on page 2.
 
+<details>
+<summary>日本語｜引き継ぎ用の作業報告書を2版で比べる</summary>
+
+[元の作業報告書 V1](https://raw.githubusercontent.com/ewardlee/docmate-public-tests/main/Inputs/Field_Service_Work_Order_V1.pdf)と[改訂版 V2](https://raw.githubusercontent.com/ewardlee/docmate-public-tests/main/Inputs/Field_Service_Work_Order_V2.pdf)は、どちらも架空の2ページのPDFです。
+
+1. 2つのPDFを「ファイル」に保存し、[App StoreのDocMate](https://apps.apple.com/jp/app/id6786910043)に取り込みます。
+2. **比較（Pro機能）**でV1を元のファイル、V2を改訂版に指定します。作業完了時刻、フィルターの数量、合計金額、次の対応を元のPDFと照らし合わせてください。
+3. 試せたことや迷った箇所があれば、[サンプルの感想](https://github.com/ewardlee/docmate-public-tests/issues/1)を一文でお寄せください。実際の顧客情報や書類を共有する必要はありません。
+
+</details>
+
 ## The files
 
 **[Open / download ready-made work order V1 (PDF)](https://raw.githubusercontent.com/ewardlee/docmate-public-tests/main/Inputs/Field_Service_Work_Order_V1.pdf)**
