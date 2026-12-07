@@ -14,4 +14,14 @@ Feature availability: basic signing is free. Clean restoration export, searchabl
 Website: https://docmate.me
 Contact: support@docmate.me
 
+
+## iPhone・iPadで墨消しを確認する（日本語）
+
+1. [架空の契約書PDF](https://docmate.me/real-app/try/samples/compare-original.pdf)を開き、第02節で `30 October 2026` が検索できることを確認します。
+2. 元のPDFを残し、DocMateの墨消し機能（Pro）で日付全体を選び、墨消しを適用した別のPDFを書き出します。
+3. 書き出したPDFを別のPDFビューアで開き、該当箇所を拡大します。元の日付を検索し、その箇所を選択・コピーできないことを確認します。最後に元のPDFを開き直し、日付が残っていることも確認します。
+
+[日本のApp StoreでDocMateを入手](https://apps.apple.com/jp/app/id6786910043) · [つまずいた手順を日本語で報告する](https://github.com/ewardlee/docmate-public-tests/issues/1)。公開コメントには架空の情報だけをお使いください。
+
+
 Please report device, OS, app version/build, input hash, chosen workflow/mode, result and any failures. Honest findings are welcome; no positive-review condition applies.
