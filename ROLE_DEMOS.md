@@ -8,7 +8,7 @@ These are **fictional, privacy-safe PDF samples** that you can use with **DocMat
 
 You do not need to create your own document before testing. Pick the role closest to your real work, download V1 and V2, then run the short mission.
 
-**After the test:** share privacy-safe feedback using the **[public App Store sample feedback page](https://github.com/ewardlee/docmate-public-tests/issues/1)**. Do not submit private documents or customer information.
+**After the test:** [email DocMate Team](mailto:support@docmate.me?subject=DocMate%20sample%20feedback%20-%20role%20pack&body=I%20tried%20___%20on%20___.%20The%20step%20that%20worked%20or%20where%20I%20got%20stuck%20was%20___.) or [leave a public comment](https://github.com/ewardlee/docmate-public-tests/issues/1). One sentence about what worked or where you got stuck is enough. Please use fictional details and skip attachments.
 
 ## Legal / contracts
 
