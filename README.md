@@ -1,6 +1,6 @@
 # DocMate 2.0 — Now live on the App Store
 
-**Try DocMate Pro free for 7 days** on the annual plan for eligible subscribers. Then the local annual subscription price (US$24.99/year in the US); auto-renews unless cancelled. Basic features remain free. PDF Compare requires Pro.
+**Eligible new Annual Pro subscribers can try DocMate Pro free for 7 days.** The subscription then renews at the local annual price (US$24.99/year in the US) unless cancelled. Basic features remain free. PDF Compare requires Pro.
 
 **[Download all 12 fictional PDFs in one ZIP](https://github.com/ewardlee/docmate-public-tests/releases/download/v2-fictional-pdf-samples/DocMate_V2_Fictional_PDF_Sample_Packs.zip)**. Or open one pair at a time from the sample page below.
 
