@@ -39,7 +39,7 @@ Historical [external TestFlight test notes](BETA.md) are retained only as archiv
 ## Press and awards
 
 - **Mac4Ever** included DocMate in its [December 1, 2026 reader-app roundup](https://www.mac4ever.com/divers/199420-les-apps-des-lecteurs-du-jour-photorama-hebday-docmate-et-snowy).
-- **The Usefuls 2026** named DocMate a [Most Underrated finalist](https://theusefulmedia.com/apps/usefuls/2026/docmate/?ref=docmate). Public voting closes December 16.
+- **The Usefuls 2026** named DocMate a [Most Underrated finalist](https://theusefulmedia.com/apps/usefuls/2026/docmate/?ref=docmate). To vote voluntarily, open the finalist page, choose **Vote for DocMate**, then select DocMate under **Most Underrated** and follow the organizer’s prompts. Voting closes December 16.
 
 ## Official links
 
