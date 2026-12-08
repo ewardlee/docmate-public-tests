@@ -30,7 +30,7 @@ Use the existing fictional service agreement pair:
 - [Supplier Quote - V1](Inputs/Finance_Supplier_Quote_V1.pdf)
 - [Supplier Quote - V2](Inputs/Finance_Supplier_Quote_V2.pdf)
 
-**Known changes:** unit price / total changes from **USD 2,450** to **USD 2,590**, and delivery moves from **5 Nov** to **8 Nov 2026**.
+**Known changes:** unit price changes from **USD 490** to **USD 518**, total changes from **USD 2,450** to **USD 2,590**, and delivery moves from **5 Nov** to **8 Nov 2026**.
 
 **Mission:** Compare → identify every changed commercial term → Review → keep the approved copy in Workspace.
 
@@ -69,7 +69,7 @@ Use the existing fictional service agreement pair:
 - [Assignment Brief - V1](Inputs/Student_Assignment_Brief_V1.pdf)
 - [Assignment Brief - V2](Inputs/Student_Assignment_Brief_V2.pdf)
 
-**Known changes:** submission deadline moves from **10 Nov** to **14 Nov 2026**, and V2 adds a **one-page search appendix**.
+**Known changes:** submission deadline moves from **10 Nov** to **14 Nov 2026**, and V2 adds a **requirement to submit a one-page search appendix**.
 
 **Mission:** Compare → find both changes → Review → keep the correct version in Workspace.
 
