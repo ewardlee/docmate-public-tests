@@ -10,7 +10,9 @@
 
 **DocMate 2.0 is publicly available for iPhone and iPad.** When someone sends a revised PDF right before signing, check what actually changed. Scan, OCR, Compare, Review, add a visible signature, save and reopen in one mobile workflow. PDF Compare requires DocMate Pro; verify important changes against the original document.
 
-**[Download DocMate 2.0 on the App Store](https://apps.apple.com/app/id6786910043)**
+**[Download DocMate on the App Store](https://apps.apple.com/app/apple-store/id6786910043?pt=129113461&ct=github-supplier-samples-dec08&mt=8)**
+
+[App Store France](https://apps.apple.com/fr/app/apple-store/id6786910043?pt=129113461&ct=github-samples-fr-dec08&mt=8) · [台灣 App Store](https://apps.apple.com/tw/app/apple-store/id6786910043?pt=129113461&ct=github-samples-tw-dec08&mt=8) · [App Store Indonesia](https://apps.apple.com/id/app/apple-store/id6786910043?pt=129113461&ct=github-samples-id-dec08&mt=8)
 
 See **[eight work stories on the official DocMate V2 website](https://docmate.me/stories/)**.
 
