@@ -1,6 +1,10 @@
-# DocMate 2.0 — Now live on the App Store
+# Try DocMate: PDF Scanner & OCR on iPhone and iPad
 
-**Eligible new Annual Pro subscribers can try DocMate Pro free for 7 days.** The subscription then renews at the local annual price (US$24.99/year in the US) unless cancelled. Basic features remain free. PDF Compare requires Pro.
+Scan one or more pages on iPhone or iPad and export a standard PDF for free. When someone sends a revised PDF before signing, use DocMate Pro to compare the two files and verify important changes against the originals.
+
+**[Download DocMate on the App Store](https://apps.apple.com/app/apple-store/id6786910043?pt=129113461&ct=github-supplier-samples-dec08&mt=8)**
+
+[App Store France](https://apps.apple.com/fr/app/apple-store/id6786910043?pt=129113461&ct=github-samples-fr-dec08&mt=8) · [台灣 App Store](https://apps.apple.com/tw/app/apple-store/id6786910043?pt=129113461&ct=github-samples-tw-dec08&mt=8) · [App Store Indonesia](https://apps.apple.com/id/app/apple-store/id6786910043?pt=129113461&ct=github-samples-id-dec08&mt=8)
 
 **[Download all 12 fictional PDFs in one ZIP](https://github.com/ewardlee/docmate-public-tests/releases/download/v2-fictional-pdf-samples/DocMate_V2_Fictional_PDF_Sample_Packs.zip)**. Or open one pair at a time from the sample page below.
 
@@ -8,11 +12,7 @@
 
 **[Tell us what happened when you tried a sample](https://github.com/ewardlee/docmate-public-tests/issues/1).** One sentence about what worked or where you got stuck is enough. Use the fictional samples and keep personal or client documents out of public comments.
 
-**DocMate 2.0 is publicly available for iPhone and iPad.** When someone sends a revised PDF right before signing, check what actually changed. Scan, OCR, Compare, Review, add a visible signature, save and reopen in one mobile workflow. PDF Compare requires DocMate Pro; verify important changes against the original document.
-
-**[Download DocMate on the App Store](https://apps.apple.com/app/apple-store/id6786910043?pt=129113461&ct=github-supplier-samples-dec08&mt=8)**
-
-[App Store France](https://apps.apple.com/fr/app/apple-store/id6786910043?pt=129113461&ct=github-samples-fr-dec08&mt=8) · [台灣 App Store](https://apps.apple.com/tw/app/apple-store/id6786910043?pt=129113461&ct=github-samples-tw-dec08&mt=8) · [App Store Indonesia](https://apps.apple.com/id/app/apple-store/id6786910043?pt=129113461&ct=github-samples-id-dec08&mt=8)
+**Eligible new Annual Pro subscribers can try DocMate Pro free for 7 days.** The subscription then renews at the local annual price (US$24.99/year in the US) unless cancelled.
 
 See **[eight work stories on the official DocMate V2 website](https://docmate.me/stories/)**.
 
