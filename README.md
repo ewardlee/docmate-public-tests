@@ -32,7 +32,7 @@ Historical [external TestFlight test notes](BETA.md) are retained only as archiv
 2. 匯入 DocMate，用 **Redaction（需要 Pro）** 選取完整日期，再另存一份套用遮蔽的 PDF。保留原檔。
 3. 用另一個 PDF 閱讀器重開匯出的副本。放大查看該區，搜尋原日期，並嘗試選取或複製該處文字。再重開原檔，確認交期仍在。這是這個範例的驗收步驟。正式文件請依自己的分享與審核流程處理。
 
-[台灣 App Store](https://apps.apple.com/tw/app/id6786910043) · [用虛構內容回報哪一步卡住](https://github.com/ewardlee/docmate-public-tests/issues/1)
+[台灣 App Store](https://apps.apple.com/tw/app/apple-store/id6786910043?pt=129113461&ct=github-samples-tw-dec08&mt=8) · [用虛構內容回報哪一步卡住](https://github.com/ewardlee/docmate-public-tests/issues/1)
 
 ---
 
