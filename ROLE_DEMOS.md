@@ -34,7 +34,7 @@ Use the existing fictional service agreement pair:
 
 **Mission:** Compare → identify every changed commercial term → Review → keep the approved copy in Workspace.
 
-**Finance / Procurement App Store download:** https://apps.apple.com/app/id6786910043
+**[DocMate on the App Store for PDF review workflows](https://apps.apple.com/app/id6786910043?ppid=7a6d98d1-71d4-49c3-ac6c-3876b5a336ae)**
 
 ---
 
