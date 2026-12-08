@@ -61,7 +61,7 @@ This is a **test**, not a claim that every step has been confirmed to work in al
 
 - Take a privacy-safe screenshot and note the exact step, device and app version.
 - [Share a brief App Store workflow note](https://github.com/ewardlee/docmate-public-tests/issues/1)
-- [Report an App Store version issue](https://github.com/ewardlee/docmate-public-tests/issues/new?template=beta-feedback.yml)
+- [Report an App Store version issue on GitHub](https://github.com/ewardlee/docmate-public-tests/issues/new?template=beta-feedback.yml) or [email DocMate Team](mailto:support@docmate.me?subject=DocMate%20App%20Store%20feedback). One specific sentence is enough.
 - [DocMate 2.0 App Store download](https://apps.apple.com/app/id6786910043)
 
 Please report your device, app build, exact steps, what you expected, what happened, and whether Airplane Mode was on. **Never submit real contracts, addresses, IDs or signatures.**
