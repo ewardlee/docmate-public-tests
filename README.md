@@ -16,6 +16,10 @@ See **[eight work stories on the official DocMate V2 website](https://docmate.me
 
 Try a fictional document that matches your real work: **[Stories by profession](SCENARIOS.md)** · **[Ready-made PDF samples](ROLE_DEMOS.md)** · **[Field-service work-order demo](FIELD_SERVICE_DEMO.md)**. These examples are fictional, not customer testimonials. Public App Store installation does not require TestFlight.
 
+**En français · Vérifier un devis révisé sur iPad.** Le fournisseur dit avoir modifié la date de livraison. Ouvrez le [devis initial](https://docmate.me/real-app/try/samples/Finance_Supplier_Quote_V1.pdf) et le [devis révisé](https://docmate.me/real-app/try/samples/Finance_Supplier_Quote_V2.pdf), puis vérifiez aussi le prix unitaire et le total. Les deux devis sont fictifs. La comparaison dans DocMate nécessite Pro.
+
+[Voir le parcours de comparaison sur l’App Store France](https://apps.apple.com/fr/app/id6786910043?ppid=7a6d98d1-71d4-49c3-ac6c-3876b5a336ae) · [Consulter les réponses après l’essai ou donner un retour](https://github.com/ewardlee/docmate-public-tests/issues/1)
+
 Historical [external TestFlight test notes](BETA.md) are retained only as archive material.
 
 ---
