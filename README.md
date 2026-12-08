@@ -22,6 +22,8 @@ Try a fictional document that matches your real work: **[Stories by profession](
 
 [Voir le parcours de comparaison sur l’App Store France](https://apps.apple.com/fr/app/id6786910043?ppid=7a6d98d1-71d4-49c3-ac6c-3876b5a336ae) · [Consulter les réponses après l’essai ou donner un retour](https://github.com/ewardlee/docmate-public-tests/issues/1)
 
+**The Usefuls 2026.** DocMate est finaliste dans la catégorie « Most Underrated ». Si vous souhaitez le soutenir, ouvrez la [fiche officielle](https://theusefulmedia.com/apps/usefuls/2026/docmate/?ref=docmate), cliquez sur **Vote for DocMate**, puis sélectionnez DocMate sur le bulletin. Le vote se termine le 16 décembre.
+
 Historical [external TestFlight test notes](BETA.md) are retained only as archive material.
 
 ---
