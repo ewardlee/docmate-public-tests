@@ -12,6 +12,8 @@ Scan one or more pages on iPhone or iPad and export a standard PDF for free. Whe
 
 **[Tell us what happened when you tried a sample](https://github.com/ewardlee/docmate-public-tests/issues/1).** One sentence about what worked or where you got stuck is enough. Use the fictional samples and keep personal or client documents out of public comments.
 
+**[Share your DocMate experience privately](https://docmate.me/en/real-stories/)** · **[Donner votre avis en privé](https://docmate.me/fr/real-stories/)**. The Real Stories Challenge is open to eligible users in the US and France. One specific observation after trying DocMate is enough. [Eligibility and official rules](https://docmate.me/en/real-stories/rules/).
+
 **Eligible new Annual Pro subscribers can try DocMate Pro free for 7 days.** The subscription then renews at the local annual price (US$24.99/year in the US) unless cancelled.
 
 See **[eight work stories on the official DocMate V2 website](https://docmate.me/stories/)**.
